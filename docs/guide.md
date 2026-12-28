@@ -1,11 +1,11 @@
-# Overhead 0.8.3 Beta 安装与使用指南 / Guide
+# Overhead 0.8.4 Beta 安装与使用指南 / Guide
 
 ## 安装之前
 
 需要 **Apple 芯片**（M 系列）及 **macOS 15.4 或更高版本**。升级前请先开盖，等正在运行的任务跑完，关掉「保持唤醒」并退出旧版（顺手备份一下笔记更稳妥）。
 
 - **从 0.8.1 或更早版本升级**：这次需要按下方步骤手动拖入安装一次（0.8.2 起后续版本可直接用应用内的「更新并重启」）。升级后如果合盖防休眠提示需要重新授权，保持开盖并关闭唤醒，点合盖开关旁的 `ⓘ` →「一键修复」即可。
-- **如果装过早期内测脚本版合盖服务**：请先在旧版的「设置 → 防休眠」里点击「卸载辅助服务」，确认系统恢复正常睡眠后再替换新版。
+- **如果装过早期内测脚本版合盖服务**：无需降级或手动卸载。使用原账户，从「应用程序」启动新版，点「一键迁移」。选了「稍后」也可点合盖开关旁的 ⓘ 重试。按提示授权并允许后台运行，迁移完成后再手动开启合盖防休眠。若校验失败，请复制自检信息反馈，切勿自行删除服务文件。
 
 ## 下载与安装
 
@@ -14,7 +14,7 @@
 
 ~~~sh
 cd "$HOME/Downloads"
-shasum -a 256 -c Overhead-0.8.3-arm64.dmg.sha256
+shasum -a 256 -c Overhead-0.8.4-arm64.dmg.sha256
 ~~~
 
 3. 打开 DMG，把 `Overhead` 拖入「应用程序」文件夹，推出磁盘映像后从「应用程序」启动。
@@ -42,7 +42,7 @@ shasum -a 256 -c Overhead-0.8.3-arm64.dmg.sha256
 Requires **Apple silicon** and **macOS 15.4 or later**. Before upgrading, keep the lid open, wait for active jobs to finish, turn off **Stay awake**, and quit the old app.
 
 - **Upgrading from 0.8.1 or earlier**: Install manually once by dragging the new app from the DMG into Applications (0.8.2+ supports in-app **Update and Restart**). If Closed-lid mode asks for re-approval afterward, click `ⓘ` next to the switch and run the one-click repair.
-- **Legacy internal builds**: If you used an older script-based lid helper, remove it under **Settings → Keep Awake** in the old app before upgrading.
+- **Legacy internal builds**: No downgrade or manual removal is needed. Launch the new app from Applications using the original account. Choose **Migrate**, or retry via ⓘ next to Closed-Lid Mode. Approve background activity if prompted, then enable closed-lid mode manually. If verification fails, copy the diagnostics instead of deleting service files.
 
 ### Download & First Launch
 

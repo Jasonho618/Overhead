@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png?v=2" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>Close the lid and let your builds and agents finish.</strong><br>A native macOS pull-down shelf for closed-lid Keep Awake, Clipboard History, and local Markdown notes.</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>Download Overhead 0.8.3 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation Guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.4/Overhead-0.8.4-arm64.dmg"><strong>Download Overhead 0.8.4 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation Guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
 
 Press <kbd>Option</kbd> + <kbd>Space</kbd> (or click the notch / menu bar icon) to pull down the panel, and press <kbd>Esc</kbd> to dismiss it. **Timers and clipboard tracking keep running quietly in the background.**
 

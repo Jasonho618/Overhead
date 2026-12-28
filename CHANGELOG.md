@@ -1,5 +1,12 @@
 # Overhead 版本记录 / Changelog
 
+## 0.8.4 Beta · 构建 45
+
+- 安装过早期脚本版合盖服务的用户可以直接迁移，无需降级。迁移前会检查账户、文件和睡眠状态。
+- 内建屏幕刘海展开时，左右上角以小圆弧衔接屏幕边缘。外接屏胶囊保持原样。
+- Migrate the early script-based lid helper without downgrading. Overhead checks account ownership, helper files and sleep status first.
+- The expanded notch on the built-in display now curves into the screen edge. The external display pill is unchanged.
+
 ## 0.8.3 Beta · 构建 44
 
 - **修复合盖状态提示残留**：关闭「保持唤醒」后会自动刷新系统睡眠状态，不再出现系统睡眠明明已恢复、面板却还挂着「需检查恢复」的情况。
