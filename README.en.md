@@ -2,86 +2,80 @@
 
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
-<p align="center"><strong>Keep your Mac awake on a timer.</strong><br>Step away while a build, script, or coding agent runs. No need to keep nudging the mouse.</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>Download Overhead 0.8.3 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
+<p align="center"><strong>Close the lid and let your builds and agents finish.</strong><br>A native macOS pull-down shelf for closed-lid Keep Awake, Clipboard History, and local Markdown notes.</p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>Download Overhead 0.8.3 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation Guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
 
-Press <kbd>Option</kbd> + <kbd>Space</kbd> or click the checkmark in the menu bar. Pick a duration in the middle pane. When you see **Awake** in green, press <kbd>Esc</kbd> to close the panel. The timer keeps running.
+Press <kbd>Option</kbd> + <kbd>Space</kbd> (or click the notch / menu bar icon) to pull down the panel, and press <kbd>Esc</kbd> to dismiss it. **Timers and clipboard tracking keep running quietly in the background.**
 
-![Overhead tutorial showing the timer between Clipboard and Quick Notes](images/en/panel.png)
+![Overhead three-pane panel with Clipboard History, Keep Awake timer, and Quick Notes](images/en/panel.png)
 
-[Keep Awake](#keep-awake) · [Installation](#installation) · [Clipboard](#clipboard) · [Quick Notes](#quick-notes) · [Settings](#settings) · [Updates and feedback](#updates-and-feedback)
+[Keep Awake](#keep-awake) · [Installation](#installation) · [Clipboard](#clipboard) · [Quick Notes](#quick-notes) · [Settings](#settings) · [Updates & Feedback](#updates-and-feedback)
 
 ## Keep Awake
 
-Heading out for lunch with 40 minutes left on a build? Choose **1 hr**. Overhead prevents idle sleep for the next hour, then lets your usual sleep settings take over.
+Running a long build, script, or coding agent? Pick a duration (30 min to 4 hrs) or set **No Limit**—no more nudging the trackpad every few minutes. Once the timer ends, your Mac automatically returns to its normal sleep settings.
 
-### Keep working with the lid closed
+### Keep running with the lid closed
 
-Choose a duration and turn on **Closed-lid mode**. Approve the helper with an administrator account. If prompted, allow Overhead under **System Settings → General → Login Items & Extensions**. Check that the switch is on before closing the lid.
+Pick a duration and turn on **Closed-lid mode**. On first use, macOS will ask for administrator approval to install a lightweight local helper (and, if prompted, to allow Overhead under **System Settings → General → Login Items & Extensions**). Once the switch turns on, you can close your MacBook and let background tasks keep running.
 
-When you unplug a monitor, wait for **Rechecking…** to clear. The timer continues from where it was. If you see an interruption warning, leave the lid open and click ⓘ for diagnostics.
+- **Timed or No Limit** — Set a fixed countdown when you know roughly how long a job takes, or use **No Limit** and flip it off when you’re done.
+- **Keep display on** — Useful for dashboards, presentations, or UI/browser agents that capture screenshots and break if the screen blanks out (system screen lock still applies).
+- **Stop on low battery** — Automatically ends the wake session if battery charge drops to your chosen threshold on battery power.
+- **Keep Awake only mode** — Don’t need the side panes? Turn on **Settings → General → Keep Awake only** for a compact standalone timer window. Your existing clips and notes stay untouched until you switch back.
 
-> This setting affects sleep for the entire Mac. Use a hard, ventilated surface. Turn off **Stay awake** and confirm sleep is restored before putting your MacBook in a bag.
+<p align="center"><img src="images/en/timer.png" width="360" alt="Compact single-pane Keep Awake window with a two-hour countdown"></p>
 
-<p align="center"><img src="images/en/timer.png" width="360" alt="Keep Awake in single-pane mode with a two-hour timer ending at 15:55"></p>
-
-| What’s running | What to choose |
-| --- | --- |
-| A build, download, or video export | Pick 30 minutes, 1 hour, 2 hours, or 4 hours. The display can still turn off. |
-| A script or agent with no clear end time | Choose **No Limit**. Turn off **Stay awake** when the job finishes. |
-| A presentation or live dashboard | Turn on **Keep display on**. Your screen lock settings still apply. |
-| A task on battery power | Enable **Stop on low battery** and pick the charge level at which the session should end. |
-
-Prefer just the timer? Turn on **Settings → General → Keep Awake only**. This hides both side panes and pauses clipboard tracking. Turn it off to bring back your history and notes.
+> **Closed-lid safety note**: Closed-lid mode temporarily prevents system sleep across the Mac. Keep your MacBook on a hard, well-ventilated surface and **always turn off Stay awake before putting it into a bag**. If you see **Rechecking…** after unplugging a monitor, leave the lid open for a moment until it clears; if protection is interrupted, click `ⓘ` to run diagnostics or repair.
 
 ## Installation
 
-1. Check **Apple menu → About This Mac**. You’ll need Apple silicon and macOS 15.4 or later.
-2. Open the DMG, drag Overhead to Applications, then eject the disk image.
-3. Launch Overhead from Applications. Clipboard tracking and Keep Awake are both off by default.
+1. **Requirements**: A Mac with **Apple silicon** running **macOS 15.4 or later**.
+2. **Install**: Open the DMG, drag `Overhead` into **Applications**, and eject the disk image.
+3. **Launch**: Open Overhead from Applications. Both Clipboard tracking and Keep Awake start turned off so nothing runs until you enable it.
 
-> Apple hasn’t notarized this beta, so macOS may block it on first launch. See the [installation guide](docs/guide.md#english). See the guide before replacing an older helper.
+> **First launch blocked by macOS?** Because this free beta isn’t notarized by Apple yet, Gatekeeper may show an “unverified developer” prompt on first open. Go to **System Settings → Privacy & Security** and click **Open Anyway**—see the [installation & verification guide](docs/guide.md#english) (and check the upgrade note first if you installed an earlier beta’s lid helper).
 
 ## Clipboard
 
-Choose **Enable Clipboard History** in the empty list or **… → Track Clipboard**. After you confirm, Overhead saves current and future copies of text and images on this Mac. Copy a few links, then click an earlier one to put it back on the clipboard. Switch to your other app and press <kbd>⌘</kbd> + <kbd>V</kbd>.
+Click **Enable Clipboard History** in the empty list (or open `… → Track Clipboard`). Overhead records copied text, links, code snippets, hex colors, and images locally, complete with the source app’s icon. Click any entry to put it right back onto the system clipboard, then press <kbd>⌘</kbd> + <kbd>V</kbd> in your target app.
 
-![The Clipboard tutorial highlights the menu for enabling tracking](images/en/clipboard.png)
+![Clipboard history showing recent copied items ready to restore](images/en/clipboard.png)
 
-- Star a clip to keep it. Click the star above the list to see your favorites.
-- Click a thumbnail to preview an image and copy it for pasting.
-- Pause tracking before copying passwords. Overhead reads the current clipboard when tracking starts, so copy something non-sensitive before resuming.
+- **Text & images** — View image thumbnails at a glance, click to preview full size and copy again, or export entries directly to disk.
+- **Favorites** — Star commands and links you reuse often; favorites never get trimmed by history size or age limits.
+- **Local & private** — Stored locally on your Mac, automatically skipping common password-manager pasteboard markers. Pause tracking anytime from `…` before copying sensitive data.
 
 ## Quick Notes
 
-Click the compose button in the right pane. The first non-empty line becomes the title. Use the **+** at the bottom left to format a heading or list.
+Jot things down without switching apps. Click the new-note button in the right pane and start typing—the first line becomes the title and filename. Type `#`, `-`, or `[]` followed by Space for instant headings, lists, and clickable todos, or use `+` at the bottom left. Every note is saved directly as a plain `.md` file on your Mac.
 
-![Quick Notes with the compose button highlighted](images/en/formatting.png)
+![Quick Notes editor with live Markdown formatting](images/en/formatting.png)
 
-### Write alongside another app
+### Pop out into a full window
 
-Open the note in its own window and place it next to your browser. Search on the left and keep writing on the right. Overhead saves your notes locally as Markdown files.
+Need more room? Click the expand button at the top right to open a two-column window alongside your browser—search and switch notes on the left while continuing the exact same editing session (undo history intact) on the right. Close the window to snap back to the top panel.
 
-<p align="center"><img src="images/en/writer.png" width="640" alt="A separate notes window with search, a list of notes, and the editor"></p>
+<p align="center"><img src="images/en/writer.png" width="640" alt="Detached two-column Quick Notes window with search sidebar and Markdown editor"></p>
 
 ## Settings
 
-Click the sliders at the top right of the timer. Under **General**, choose an appearance and language. Under **Activation**, you can also enable the Dynamic Island on external displays.
+Click the sliders icon in the middle pane to customize light/dark appearance, interface language (English, Simplified Chinese, Traditional Chinese), trigger gestures, and the optional **Dynamic Island indicator on external displays**.
 
-![Settings tutorial showing appearance, language, and activation options](images/en/settings.png)
+![Settings window showing appearance, language, and activation triggers](images/en/settings.png)
 
 ## Updates and feedback
 
-Open **Settings → About** to find these three buttons.
+Open **Settings → About** for updates, the built-in guide, and issue reporting:
 
-<p align="center"><img src="images/en/about.png" width="360" alt="About Overhead with Software Update, View Tutorial, and Feedback buttons"></p>
+<p align="center"><img src="images/en/about.png" width="360" alt="About Overhead window with Software Update, View Tutorial, and Feedback buttons"></p>
 
 | Button | What it does |
 | --- | --- |
-| Software Update | Check now or leave daily checks on. Choose Update and Restart to install after your wake session ends. Install manually if upgrading from 0.8.1 or earlier. |
-| View Tutorial | Reopen the illustrated walkthrough. |
-| Feedback | [Report a bug or suggest a feature](https://github.com/Jasonho618/Overhead/issues/new/choose). Issues are public. Hide private notes and clipboard contents in screenshots. |
+| **Software Update** | Checks daily (or on demand). Click **Update and Restart** to install automatically once active wake tasks finish. *(Upgrading from 0.8.1 or earlier requires one manual drag-to-Applications install.)* |
+| **View Tutorial** | Reopens the 5-step interactive walkthrough with control highlights. |
+| **Feedback** | [Open a bug report or feature request on GitHub](https://github.com/Jasonho618/Overhead/issues/new/choose). Please redact private notes or clipboard items before uploading screenshots. |
 
-[Releases](https://github.com/Jasonho618/Overhead/releases) · [Privacy](PRIVACY.md) · [License](LICENSE.md) · [Security](SECURITY.md)
+[Changelog](CHANGELOG.md) · [Releases](https://github.com/Jasonho618/Overhead/releases) · [Privacy](PRIVACY.md) · [License](LICENSE.md) · [Security](SECURITY.md)
 
 © Jasonho618
