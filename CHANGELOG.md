@@ -1,3 +1,11 @@
+# 0.8.1 Beta · 42
+
+- MacBook 现在可以合盖保持唤醒。首次使用需批准辅助服务。
+- 拔掉外接显示器后，如果服务回复稍慢，Overhead 会等待确认，保留原倒计时。无法恢复时才提示中断。
+
+- MacBook users can now keep their Mac awake with the lid closed. The optional helper needs administrator approval.
+- Overhead now waits for delayed replies when you unplug a display. The timer keeps running, and you only get an alert if protection fails.
+
 # 0.7.2 Beta · 40
 
 0.7.2 Beta 支持从「关于」打开 GitHub 反馈页面，补齐隐私、许可和第三方声明。

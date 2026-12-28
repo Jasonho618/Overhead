@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>让 Mac 保持唤醒，直到计时结束。</strong><br>编译项目、跑脚本、等 Agent 完成任务时，不用隔几分钟就回来动一下鼠标。</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg"><strong>下载 Overhead 0.7.2 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.1/Overhead-0.8.1-arm64.dmg"><strong>下载 Overhead 0.8.1 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
 
 按 <kbd>⌥ Option</kbd> + <kbd>空格</kbd> 或点菜单栏的对勾，选择一段时间。看到绿色的「唤醒中」后，按 <kbd>Esc</kbd> 收起面板。**面板收起后，倒计时仍会继续。**
 
@@ -13,9 +13,17 @@
 
 ## 防休眠
 
-午休前启动了一次构建，估计还要四十分钟。点「1 小时」，就可以离开电脑了。时间一到，Overhead 会结束这次防休眠，Mac 恢复原来的休眠设置。**使用 MacBook 时请保持开盖。**
+午休前启动了一次构建，估计还要四十分钟。点「1 小时」，就可以离开电脑了。时间一到，Overhead 会结束这次防休眠，Mac 恢复原来的休眠设置。
 
-<p align="center"><img src="images/timer.png" width="360" alt="单栏防休眠面板显示两小时倒计时，预计 14:30 结束"></p>
+### 合上 MacBook，继续跑任务
+
+在中栏选好时长，打开「合盖防休眠」。首次使用需要管理员授权。如果系统提示，请到「系统设置 → 通用 → 登录项与扩展」允许 Overhead，再回到面板确认合盖开关已打开。
+
+拔掉外接显示器时，若出现「正在复核…」，先别合盖。等开关恢复开启，原来的倒计时会继续。若出现中断提醒，请保持开盖，点击 ⓘ 查看原因。
+
+> 合盖模式会临时阻止整台 Mac 休眠。请放在通风的硬质桌面上，切勿放进包里运行。收纳前先关闭「保持唤醒」，确认系统已恢复正常睡眠。
+
+<p align="center"><img src="images/timer.png" width="360" alt="单栏防休眠面板显示两小时倒计时，预计 15:55 结束"></p>
 
 | 使用场景 | 怎么设置 |
 | --- | --- |

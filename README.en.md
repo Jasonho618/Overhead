@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>Keep your Mac awake on a timer.</strong><br>Step away while a build, script, or coding agent runs. No need to keep nudging the mouse.</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg"><strong>Download Overhead 0.7.2 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.1/Overhead-0.8.1-arm64.dmg"><strong>Download Overhead 0.8.1 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
 
 Press <kbd>Option</kbd> + <kbd>Space</kbd> or click the checkmark in the menu bar. Pick a duration in the middle pane. When you see **Awake** in green, press <kbd>Esc</kbd> to close the panel. The timer keeps running.
 
@@ -13,9 +13,17 @@ Press <kbd>Option</kbd> + <kbd>Space</kbd> or click the checkmark in the menu ba
 
 ## Keep Awake
 
-Heading out for lunch with 40 minutes left on a build? Choose **1 hr**. Overhead prevents idle sleep for the next hour, then lets your usual sleep settings take over. **On a MacBook, leave the lid open.**
+Heading out for lunch with 40 minutes left on a build? Choose **1 hr**. Overhead prevents idle sleep for the next hour, then lets your usual sleep settings take over.
 
-<p align="center"><img src="images/en/timer.png" width="360" alt="Keep Awake in single-pane mode with a two-hour timer ending at 14:30"></p>
+### Keep working with the lid closed
+
+Choose a duration and turn on **Closed-lid mode**. Approve the helper with an administrator account. If prompted, allow Overhead under **System Settings → General → Login Items & Extensions**. Check that the switch is on before closing the lid.
+
+When you unplug a monitor, wait for **Rechecking…** to clear. The timer continues from where it was. If you see an interruption warning, leave the lid open and click ⓘ for diagnostics.
+
+> This setting affects sleep for the entire Mac. Use a hard, ventilated surface. Turn off **Stay awake** and confirm sleep is restored before putting your MacBook in a bag.
+
+<p align="center"><img src="images/en/timer.png" width="360" alt="Keep Awake in single-pane mode with a two-hour timer ending at 15:55"></p>
 
 | What’s running | What to choose |
 | --- | --- |
@@ -32,7 +40,7 @@ Prefer just the timer? Turn on **Settings → General → Keep Awake only**. Thi
 2. Open the DMG, drag Overhead to Applications, then eject the disk image.
 3. Launch Overhead from Applications. Clipboard tracking and Keep Awake are both off by default.
 
-> Apple hasn’t notarized this beta, so macOS may block it on first launch. See the [installation guide](docs/guide.md#english). If an earlier version installed a closed-lid helper, remove it using the old app before replacing it.
+> Apple hasn’t notarized this beta, so macOS may block it on first launch. See the [installation guide](docs/guide.md#english). See the guide before replacing an older helper.
 
 ## Clipboard
 
