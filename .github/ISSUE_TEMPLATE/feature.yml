@@ -1,0 +1,16 @@
+name: "功能建议 / Feature request"
+description: "使用场景及希望的改进 / Use case and requested change"
+body:
+  - type: markdown
+    attributes:
+      value: "公开可见，请勿提供私人数据或漏洞细节。Public report — remove personal data and security details."
+  - type: input
+    id: versions
+    attributes:
+      label: "Overhead 与 macOS 版本 / Versions"
+  - type: textarea
+    id: details
+    attributes:
+      label: "使用场景及希望的改进 / Use case and requested change"
+    validations:
+      required: true

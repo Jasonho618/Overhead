@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overhead · Mac 顶栏工具</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,92%);background:radial-gradient(ellipse at top,#e2edff,transparent 62%),#f6f8fc;color:#15253d;font:16px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;text-align:center}
+nav,footer{display:flex;align-items:center;gap:20px;padding:24px 0}nav b,footer span{margin-right:auto}nav img{width:44px}a,button{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:1px solid #8592ab;border-radius:30px;padding:4px 14px}a:hover{text-decoration:underline}
+main{padding:6vh 0}h1{font-size:clamp(38px,6vw,74px);line-height:1.12;letter-spacing:-.045em;margin:18px auto}p{font-size:clamp(16px,2vw,21px);color:#4b607b}small{display:block;color:#526885;letter-spacing:.05em}.cta{display:inline-block;border-radius:30px;background:#1759cf;color:white;padding:13px 26px;margin:14px auto 16px}main img{display:block;width:100%;margin:52px auto 38px;box-shadow:0 16px 55px #15253d23;border-radius:18px}footer{flex-wrap:wrap;border-top:1px solid #98a7ba60;font-size:14px}
+@media(prefers-color-scheme:dark){body{background:radial-gradient(ellipse at top,#213759,transparent 60%),#101825;color:#f6f9ff}p,small{color:#bbcce5}.cta{background:#2864da}}
+@media(max-width:550px){nav,footer{gap:10px;font-size:13px}nav img{width:34px}main img{border-radius:6px}}
+</style>
+<nav><img src="images/icon.png" alt=""><b>Overhead</b><a data-en="Guide" href="https://github.com/Jasonho618/Overhead/blob/main/docs/guide.md">使用指南</a><a data-en="Feedback" href="https://github.com/Jasonho618/Overhead/issues/new/choose">反馈</a><button>English</button></nav>
+<main><small>OVERHEAD &nbsp; / &nbsp; macOS</small>
+<h1 data-en="One shortcut, three Mac tools.">按下 ⌥ 空格，展开工作台</h1>
+<p data-en="Recall a clip, keep your Mac awake, or jot down a Markdown note.">找回复制过的内容，让 Mac 保持唤醒，随手记下 Markdown 笔记。</p>
+<a class="cta" href="https://github.com/Jasonho618/Overhead/releases" data-en="View releases ↗">查看可用版本 ↗</a>
+<small data-en="Apple silicon · macOS 15.4+ · Currently free">Apple 芯片 · macOS 15.4 及以上 · 当前免费</small>
+<small data-en="Open-lid use only · Not notarized by Apple">仅支持开盖使用 · 未经 Apple 公证</small>
+<img src="images/panel.png" alt="Overhead — Clipboard, keep awake, Markdown"></main>
+<footer><span>© Jasonho618</span><a data-en="Privacy" href="https://github.com/Jasonho618/Overhead/blob/main/PRIVACY.md">隐私说明</a><a data-en="License" href="https://github.com/Jasonho618/Overhead/blob/main/LICENSE.md">使用许可</a><a href="https://github.com/Jasonho618/Overhead">GitHub ↗</a></footer>
+<script>
+document.querySelector('button').onclick=function(){
+ const en=document.documentElement.lang!=='en';
+ document.documentElement.lang=en?'en':'zh-CN';
+ this.textContent=en?'中文':'English';
+ document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.zh??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.zh});
+}
+</script></html>

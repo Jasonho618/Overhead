@@ -1,0 +1,16 @@
+# 0.7.2 Beta · 40
+
+0.7.2 Beta 支持从「关于」打开 GitHub 反馈页面，补齐隐私、许可和第三方声明。
+此包仅支持开盖保持唤醒，不含合盖辅助服务。若旧版已安装该服务，请先开盖、结束唤醒任务，并在旧版设置中卸载服务后再切换。依赖合盖防休眠的用户请跳过。安装包尚未经过 Apple 公证。
+
+GitHub feedback and license updates. This beta requires an open lid. Stop wake sessions and uninstall any older lid helper in the previous app before switching. Skip this release if you rely on closed-lid mode. Not notarized by Apple.
+
+# 0.7.1 Beta · 39
+
+- 新增每日检查、手动检查、更新提醒与可取消的安装包下载。安装需手动确认和替换。
+- Check daily or on demand, skip a release, or download a verified disk image. Install manually.
+
+# 0.7.0 Beta · 38
+
+- 在「关于」中新增软件更新与问题反馈入口。唤醒任务期间推迟更新重启。
+- Added Software Update and Feedback under About. Update restarts wait for wake sessions to finish.
