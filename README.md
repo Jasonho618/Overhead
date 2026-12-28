@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>让 Mac 保持唤醒，直到计时结束。</strong><br>编译项目、跑脚本、等 Agent 完成任务时，不用隔几分钟就回来动一下鼠标。</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.1/Overhead-0.8.1-arm64.dmg"><strong>下载 Overhead 0.8.1 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>下载 Overhead 0.8.3 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
 
 按 <kbd>⌥ Option</kbd> + <kbd>空格</kbd> 或点菜单栏的对勾，选择一段时间。看到绿色的「唤醒中」后，按 <kbd>Esc</kbd> 收起面板。**面板收起后，倒计时仍会继续。**
 
@@ -44,7 +44,7 @@
 
 ## 剪贴板
 
-在左栏点「…」开启「剪贴板追踪」。连续复制几个链接后，点一下想找回的那条，再回到原来的应用按 <kbd>⌘</kbd> + <kbd>V</kbd> 粘贴。
+在空列表点「开启剪贴板追踪」，或从左栏「…」开启。确认后，当前和之后复制的文字与图片会保存在这台 Mac 上。连续复制几个链接后，点一下想找回的那条，再回到原来的应用按 <kbd>⌘</kbd> + <kbd>V</kbd> 粘贴。
 
 ![剪贴板教程，蓝框标出了点击后可重新复制的历史记录](images/clipboard.png)
 
@@ -80,7 +80,7 @@
 
 | 入口 | 可以做什么 |
 | --- | --- |
-| 软件更新 | 默认每天自动检查一次，也可手动检查。收到提醒后，确认下载并手动安装。 |
+| 软件更新 | 默认每天自动检查一次，也可手动检查。选择「更新并重启」，防休眠任务结束后自动安装。从 0.8.1 或更早版本升级仍需手动安装一次。 |
 | 查看教程 | 重新打开图文教程，跟着蓝框找到各个按钮。 |
 | 问题反馈 | [报告问题或提建议](https://github.com/Jasonho618/Overhead/issues/new/choose)。请写明系统版本和操作步骤，发图前遮住私人笔记与剪贴板内容。 |
 

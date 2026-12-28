@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>Keep your Mac awake on a timer.</strong><br>Step away while a build, script, or coding agent runs. No need to keep nudging the mouse.</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.1/Overhead-0.8.1-arm64.dmg"><strong>Download Overhead 0.8.1 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>Download Overhead 0.8.3 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
 
 Press <kbd>Option</kbd> + <kbd>Space</kbd> or click the checkmark in the menu bar. Pick a duration in the middle pane. When you see **Awake** in green, press <kbd>Esc</kbd> to close the panel. The timer keeps running.
 
@@ -44,7 +44,7 @@ Prefer just the timer? Turn on **Settings → General → Keep Awake only**. Thi
 
 ## Clipboard
 
-Open **… → Track Clipboard** in the left pane. Copy a few links, then click an earlier one to put it back on the clipboard. Switch to your other app and press <kbd>⌘</kbd> + <kbd>V</kbd>.
+Choose **Enable Clipboard History** in the empty list or **… → Track Clipboard**. After you confirm, Overhead saves current and future copies of text and images on this Mac. Copy a few links, then click an earlier one to put it back on the clipboard. Switch to your other app and press <kbd>⌘</kbd> + <kbd>V</kbd>.
 
 ![The Clipboard tutorial highlights the menu for enabling tracking](images/en/clipboard.png)
 
@@ -78,7 +78,7 @@ Open **Settings → About** to find these three buttons.
 
 | Button | What it does |
 | --- | --- |
-| Software Update | Check now or leave daily checks on. You choose when to download and install updates. |
+| Software Update | Check now or leave daily checks on. Choose Update and Restart to install after your wake session ends. Install manually if upgrading from 0.8.1 or earlier. |
 | View Tutorial | Reopen the illustrated walkthrough. |
 | Feedback | [Report a bug or suggest a feature](https://github.com/Jasonho618/Overhead/issues/new/choose). Issues are public. Hide private notes and clipboard contents in screenshots. |
 

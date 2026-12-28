@@ -1,3 +1,10 @@
+# 0.8.3 Beta · 44
+
+- 关闭「保持唤醒」后，合盖状态会自动刷新，修复了睡眠已恢复时仍提示「需检查恢复」的问题。
+- 支持「更新并重启」。新版启动失败时尝试回滚。剪贴板空列表新增开启按钮。
+- Closed-lid status now clears automatically when sleep is restored.
+- Update and Restart can restore the previous app if launch fails. You can enable clipboard history directly from the empty list.
+
 # 0.8.1 Beta · 42
 
 - MacBook 现在可以合盖保持唤醒。首次使用需批准辅助服务。
