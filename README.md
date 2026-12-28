@@ -1,6 +1,6 @@
 <p align="center"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
 
-<p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
+<p align="center"><img src="images/icon.png?v=2" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>合上盖子，构建和 Agent 继续跑。</strong><br>常驻 Mac 顶栏的原生小工具——合盖防休眠、剪贴板历史和本地 Markdown 速记，一拉即用。</p>
 <p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>下载 Overhead 0.8.3 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>

@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">简体中文</a>　·　<strong>English</strong></p>
 
-<p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
+<p align="center"><img src="images/icon.png?v=2" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>Close the lid and let your builds and agents finish.</strong><br>A native macOS pull-down shelf for closed-lid Keep Awake, Clipboard History, and local Markdown notes.</p>
 <p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.3/Overhead-0.8.3-arm64.dmg"><strong>Download Overhead 0.8.3 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation Guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
