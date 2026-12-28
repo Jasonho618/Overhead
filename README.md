@@ -3,7 +3,10 @@
 <p align="center"><img src="images/icon.png?v=2" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>合上盖子，构建和 Agent 继续跑。</strong><br>常驻 Mac 顶栏的原生小工具——合盖防休眠、剪贴板历史和本地 Markdown 速记，一拉即用。</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.4/Overhead-0.8.4-arm64.dmg"><strong>下载 Overhead 0.8.4 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.5/Overhead-0.8.5-arm64.dmg"><strong>下载 Overhead 0.8.5 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
+
+
+> 从 0.8.4 或更早版本升级，请用上方链接下载 DMG 并手动替换。旧更新通道已停用。
 
 按 <kbd>⌥ Option</kbd> + <kbd>空格</kbd>（或点刘海、菜单栏图标）展开，按 <kbd>Esc</kbd> 收起。**面板收起后，倒计时和剪贴板记录照常在后台运行。**
 
@@ -72,7 +75,7 @@
 
 | 入口 | 说明 |
 | --- | --- |
-| **软件更新** | 默认每天检查一次，也可手动点查。点「更新并重启」会等当前防休眠任务跑完再自动替换（若从 0.8.1 或更早版本升级，本次仍需手动拖入安装一次）。 |
+| **软件更新** | 默认每天检查，也可手动检查。点「下载新版」后，安装包会校验并保存到「下载」。请手动替换应用。 |
 | **查看教程** | 随时重看内置的五步图文引导，点击说明可高亮对应按钮位置。 |
 | **问题反馈** | [到 GitHub 提 Bug 或建议](https://github.com/Jasonho618/Overhead/issues/new/choose)。附上系统版本和复现步骤即可，截图前记得遮挡私人笔记与剪贴板内容。 |
 

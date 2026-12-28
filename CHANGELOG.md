@@ -1,5 +1,10 @@
 # Overhead 版本记录 / Changelog
 
+## 0.8.5 Beta · 构建 46
+
+- 更新改为下载后手动安装。Overhead 验证安装包并保存到「下载」，不会退出、替换应用或重启。旧版用户请从 GitHub 手动下载本版。
+- Updates now save a verified DMG to Downloads. Overhead stays open and leaves installation to you. Users on older versions should download this release directly from GitHub.
+
 ## 0.8.4 Beta · 构建 45
 
 - 安装过早期脚本版合盖服务的用户可以直接迁移，无需降级。迁移前会检查账户、文件和睡眠状态。
