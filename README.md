@@ -1,13 +1,30 @@
+<p align="center"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
+
 <p align="center"><img src="images/icon.png" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
-<p align="center">在 Mac 屏幕顶部找回复制过的内容、设置防休眠计时，或随手记下一个想法。</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg"><strong>下载 Overhead 0.7.2 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a>　·　<a href="docs/guide.md#english">English</a></p>
+<p align="center"><strong>让 Mac 保持唤醒，直到计时结束。</strong><br>编译项目、跑脚本、等 Agent 完成任务时，不用隔几分钟就回来动一下鼠标。</p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg"><strong>下载 Overhead 0.7.2 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
 
-![主面板从左到右依次为剪贴板、防休眠计时和快捷记事](images/panel.png)
+按 <kbd>⌥ Option</kbd> + <kbd>空格</kbd> 或点菜单栏的对勾，选择一段时间。看到绿色的「唤醒中」后，按 <kbd>Esc</kbd> 收起面板。**面板收起后，倒计时仍会继续。**
 
-按 <kbd>⌥ Option</kbd> + <kbd>空格</kbd> 打开面板，按 <kbd>Esc</kbd> 收起。也可以直接点击菜单栏里的对勾图标。
+![主面板中央显示剩余时间，左侧是剪贴板，右侧是快捷记事](images/panel.png)
 
-[剪贴板](#剪贴板)　·　[防休眠](#防休眠)　·　[快捷记事](#快捷记事)　·　[个性化设置](#个性化设置)　·　[更新与反馈](#更新与反馈)
+[防休眠](#防休眠)　·　[安装](#第一次使用)　·　[剪贴板](#剪贴板)　·　[快捷记事](#快捷记事)　·　[个性化设置](#个性化设置)　·　[更新与反馈](#更新与反馈)
+
+## 防休眠
+
+午休前启动了一次构建，估计还要四十分钟。点「1 小时」，就可以离开电脑了。时间一到，Overhead 会结束这次防休眠，Mac 恢复原来的休眠设置。**使用 MacBook 时请保持开盖。**
+
+<p align="center"><img src="images/timer.png" width="360" alt="单栏防休眠面板显示两小时倒计时，预计 14:30 结束"></p>
+
+| 使用场景 | 怎么设置 |
+| --- | --- |
+| 构建、下载或导出视频 | 选 30 分钟、1 小时、2 小时或 4 小时。屏幕可以照常熄灭。 |
+| 不确定脚本或 Agent 要跑多久 | 选「不限时」。任务完成后手动关闭「保持唤醒」。 |
+| 演示或查看实时进度 | 开启「屏幕常亮」。系统的锁屏设置仍然生效。 |
+| 没接电源 | 开启「低电量停止」，选择电量阈值。电量降到该值时，防休眠自动结束。 |
+
+只需要上图这样的计时器？在「设置 → 通用」里打开「仅使用防休眠」。剪贴板追踪会暂停，已有记录和笔记都会保留。关闭该选项即可恢复三栏。
 
 ## 第一次使用
 
@@ -19,23 +36,13 @@
 
 ## 剪贴板
 
-**刚复制了第二个链接，又想用回第一个？** 在左栏点「…」开启「剪贴板追踪」。需要时，点一下历史记录里的链接，就能回到原来的应用按 <kbd>⌘</kbd> + <kbd>V</kbd> 粘贴。
+在左栏点「…」开启「剪贴板追踪」。连续复制几个链接后，点一下想找回的那条，再回到原来的应用按 <kbd>⌘</kbd> + <kbd>V</kbd> 粘贴。
 
 ![剪贴板教程，蓝框标出了点击后可重新复制的历史记录](images/clipboard.png)
 
 - **收藏常用内容**　点记录旁的星标保存，再点列表顶部的星标，只看收藏。
 - **取回图片**　点缩略图查看大图，再切到聊天窗口或文档里粘贴。
 - **保护隐私**　开启追踪时会读取当前剪贴板。复制密码前请暂停追踪，等剪贴板内容换成普通文本后再恢复。
-
-## 防休眠
-
-**下载大文件时，让 Mac 保持清醒两小时。** 在中栏点「2 小时」，看到绿色的「唤醒中」和预计结束时间，就可以收起面板了。
-
-<p align="center"><img src="images/timer.png" width="360" alt="已选择两小时，计时器显示唤醒中，预计 14:30 结束"></p>
-
-- 只想让任务继续运行，可以让「屏幕常亮」保持关闭。演示时需要持续显示画面，再打开它。
-- 用电池时，可以开启「低电量停止」并选择电量阈值。任务提前完成，直接关闭「保持唤醒」。
-- **请保持笔记本开盖。** 这个版本不支持合盖防休眠。
 
 ## 快捷记事
 
@@ -55,7 +62,6 @@
 
 ![设置教程，蓝框标出外接显示器上的灵动岛开关](images/settings.png)
 
-- **只想用计时器**　打开「仅使用防休眠」，两侧面板会隐藏，剪贴板追踪也会暂停。已有记录和笔记会保留。
 - **调整显示方式**　在「通用」里选择外观和语言，在「触发方式」里选择常用的打开入口。
 
 ## 更新与反馈
