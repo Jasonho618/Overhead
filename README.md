@@ -1,25 +1,42 @@
-# Overhead
+# Overhead 使用说明
 
-**0.7.2 Beta · 开盖使用 · 未经 Apple 公证**　请先阅读[安装与旧版迁移说明](docs/guide.md)。
+按 **⌥ 空格**，在 Mac 屏幕顶部打开 Overhead。左边找回复制过的内容，中间设置防休眠计时，右边随手记下想法。按 **Esc** 收起面板。
 
-**Open-lid use only. Not notarized by Apple.** See the [installation and migration guide](docs/guide.md) before upgrading.
+[下载 0.7.2 Beta（DMG）](https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg) · [安装与迁移](docs/guide.md) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/Jasonho618/Overhead/issues/new/choose) · [English guide](docs/guide.md#english)
 
-Mac 菜单栏里的剪贴板、防休眠计时与 Markdown 记事。按 **⌥ 空格**，从屏幕顶部打开。
+![Overhead 三栏面板，左侧为剪贴板，中间为防休眠计时，右侧为快捷记事](images/panel.png)
 
-A clipboard history, keep-awake timer and Markdown scratchpad for your Mac. Press **Option–Space** to open.
+## 第一次安装
 
-![Overhead](images/panel.png)
+1. 打开苹果菜单  →「关于本机」，确认 Mac 使用 Apple 芯片，系统为 macOS 15.4 或更高版本。
+2. 下载并打开上方的 DMG，将 Overhead 拖到「应用程序」，推出磁盘映像。
+3. 从「应用程序」打开 Overhead。点击菜单栏的对勾图标或按 **⌥ 空格** 打开面板。点击中栏右上角的设置图标，可以调整语言、触发方式和记事目录。
 
-适用于 Apple 芯片及 macOS 15.4 以上版本（含 15.4）。当前免费，保留未来调整定价的权利。
+此测试版未经 Apple 公证。如果 macOS 拦截启动，请先查看[安装包校验与首次打开说明](docs/guide.md#下载与安装)。
 
-Requires Apple silicon and macOS 15.4 or later. Currently free to use. Future pricing may change.
+**从旧版升级时**，如果安装过合盖辅助服务，请先保持开盖，等任务结束后关闭「保持唤醒」，再到旧版设置中卸载该服务。需要合盖运行任务的用户请跳过此版本。
 
-[下载 0.7.2 Beta / Download DMG](https://github.com/Jasonho618/Overhead/releases/download/v0.7.2/Overhead-0.7.2-arm64.dmg) · [Releases](https://github.com/Jasonho618/Overhead/releases) · [使用指南 / Guide](docs/guide.md) · [反馈 / Feedback](https://github.com/Jasonho618/Overhead/issues/new/choose) · [更新日志 / Changes](CHANGELOG.md)
+## 找回之前复制的内容
 
-本仓库仅分发应用和文档。请选择 Releases 中的 DMG。GitHub 自动生成的 ZIP 和 TAR 只含本仓库资料。
+在左栏点击「…」，打开「剪贴板追踪」。这项功能默认关闭，开启时会读取当前剪贴板。复制密码等敏感信息前，请先暂停追踪。
 
-Download the DMG from Releases. GitHub’s source archives contain distribution materials only.
+试着连续复制两段文字，再点开第一条记录。回到原来的应用，按 **⌘ V** 就能粘贴第一段。常用的文字、链接或图片可以点星标收藏。
 
-[隐私 / Privacy](PRIVACY.md) · [许可 / License](LICENSE.md) · [安全 / Security](SECURITY.md)
+## 让 Mac 在任务运行时保持唤醒
+
+例如，下载大文件时，在中栏选择「1 小时」就会开始计时。收起面板后计时继续，任务提前完成时可以直接关闭「保持唤醒」。
+
+这个版本仅支持**开盖使用**。如果只需要让任务继续运行，可以让显示器正常熄灭。
+
+## 快速记一条笔记
+
+在右栏新建笔记，输入文字或 Markdown。需要边看资料边写时，可以把笔记放到独立窗口。下次打开面板，在记事列表上方输入关键词即可查找笔记。
+
+## 更新与反馈
+
+- **检查更新**　默认每天自动检查一次，也可以打开「设置 → 关于 → 软件更新」手动检查。发现新版本后，确认下载，再手动安装。
+- **提交反馈**　在「关于」里点击「问题反馈」，或直接[提交问题或建议](https://github.com/Jasonho618/Overhead/issues/new/choose)。反馈内容公开可见，请先遮盖截图里的剪贴板内容和私人笔记。
+
+[历史版本](https://github.com/Jasonho618/Overhead/releases) · [隐私说明](PRIVACY.md) · [软件许可](LICENSE.md) · [安全反馈](SECURITY.md)
 
 © Jasonho618
