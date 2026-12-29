@@ -5,8 +5,7 @@
 <p align="center"><strong>Close the lid and let your builds and agents finish.</strong><br>A native macOS pull-down shelf for closed-lid Keep Awake, Clipboard History, and local Markdown notes.</p>
 <p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.5/Overhead-0.8.5-arm64.dmg"><strong>Download Overhead 0.8.5 Beta (DMG)</strong></a> · <a href="docs/guide.md#english">Installation Guide</a> · <a href="https://github.com/Jasonho618/Overhead/issues/new/choose">Feedback</a></p>
 
-
-> Upgrading from 0.8.4 or earlier? Download the DMG above and replace the app manually. The old update feed is retired.
+> Upgrading from 0.8.4 or earlier? Download the DMG above and drag Overhead into **Applications** to replace it.
 
 Press <kbd>Option</kbd> + <kbd>Space</kbd> (or click the notch / menu bar icon) to pull down the panel, and press <kbd>Esc</kbd> to dismiss it. **Timers and clipboard tracking keep running quietly in the background.**
 
@@ -75,7 +74,7 @@ Open **Settings → About** for updates, the built-in guide, and issue reporting
 
 | Button | What it does |
 | --- | --- |
-| **Software Update** | Checks daily or on demand. Choose **Download Update** to save the verified DMG to Downloads. Replace the app yourself when ready. |
+| **Software Update** | Checks daily or on demand. Choose **Download Update** to save the verified DMG to Downloads, then replace the app once your tasks finish. |
 | **View Tutorial** | Reopens the 5-step interactive walkthrough with control highlights. |
 | **Feedback** | [Open a bug report or feature request on GitHub](https://github.com/Jasonho618/Overhead/issues/new/choose). Please redact private notes or clipboard items before uploading screenshots. |
 
