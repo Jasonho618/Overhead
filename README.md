@@ -3,7 +3,7 @@
 <p align="center"><img src="images/icon.png?v=2" width="88" alt="Overhead"></p>
 <h1 align="center">Overhead</h1>
 <p align="center"><strong>合上盖子，构建和 Agent 继续跑。</strong><br>常驻 Mac 顶栏的原生小工具——合盖防休眠、剪贴板历史和本地 Markdown 速记，一拉即用。</p>
-<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.5/Overhead-0.8.5-arm64.dmg"><strong>下载 Overhead 0.8.5 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
+<p align="center"><a href="https://github.com/Jasonho618/Overhead/releases/download/v0.8.6/Overhead-0.8.6-arm64.dmg"><strong>下载 Overhead 0.8.6 Beta（DMG）</strong></a>　·　<a href="docs/guide.md">安装指南</a>　·　<a href="https://github.com/Jasonho618/Overhead/issues/new/choose">问题反馈</a></p>
 
 > 从 0.8.4 或更早版本升级，请用上方链接下载 DMG，拖入「应用程序」替换即可。
 

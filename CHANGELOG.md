@@ -1,5 +1,10 @@
 # Overhead 版本记录 / Changelog
 
+## 0.8.6 Beta · 构建 47
+
+- 改善反复切换供电和外屏后合盖保护的自动恢复。恢复成功时保留原倒计时。更新了提交反馈前的隐私提醒。
+- Improved closed-lid recovery after repeated power and display changes. Recovery preserves the timer. Updated the privacy reminder for feedback.
+
 ## 0.8.5 Beta · 构建 46
 
 - 更新改为下载后手动安装。Overhead 验证安装包并保存到「下载」，不会退出、替换应用或重启。旧版用户请从 GitHub 手动下载本版。

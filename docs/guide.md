@@ -1,4 +1,4 @@
-# Overhead 0.8.5 Beta 安装与使用指南 / Guide
+# Overhead 0.8.6 Beta 安装与使用指南 / Guide
 
 ## 安装之前
 
@@ -14,7 +14,7 @@
 
 ~~~sh
 cd "$HOME/Downloads"
-shasum -a 256 -c Overhead-0.8.5-arm64.dmg.sha256
+shasum -a 256 -c Overhead-0.8.6-arm64.dmg.sha256
 ~~~
 
 3. 打开 DMG，把 `Overhead` 拖入「应用程序」文件夹，推出磁盘映像后从「应用程序」启动。
